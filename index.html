@@ -1,0 +1,228 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MEGA GYM</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loading" id="loading">
+        <div class="spinner"></div>
+    </div>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="nav-container">
+            <div class="logo">
+                <div class="logo-icon">
+                    <i class="fas fa-dumbbell"></i>
+                </div>
+                <span>MEGA GYM</span>
+            </div>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="#home">Início</a></li>
+                    <li><a href="#modalidades">Modalidades</a></li>
+                    <li><a href="#precos">Planos</a></li>
+                    <li><a href="#horarios">Horários</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+                <div class="mobile-menu" id="mobile-menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <div class="hero-logo">
+                <i class="fas fa-dumbbell"></i>
+            </div>
+            <h1>MEGA GYM</h1>
+            <p class="subtitle">Carmópolis</p>
+            <p style="margin-bottom: 2rem; font-size: 1.2rem; color: #cccccc;">
+                Mais que uma academia, seu novo estilo de vida!
+            </p>
+            <a href="#modalidades" class="cta-button">Conheça Nossas Modalidades</a>
+        </div>
+    </section>
+
+    <!-- Modalidades -->
+    <section class="section modalidades" id="modalidades">
+        <div class="container">
+            <h2 class="section-title">MODALIDADES DISPONÍVEIS</h2>
+            <div class="modalidades-grid">
+                <div class="modalidade-card">
+                    <i class="fas fa-dumbbell"></i>
+                    <h3>MUSCULAÇÃO</h3>
+                    <p>Equipamentos modernos e ambiente climatizado para seus treinos de força e hipertrofia.</p>
+                </div>
+                <div class="modalidade-card">
+                    <i class="fas fa-running"></i>
+                    <h3>TREINAMENTO FUNCIONAL</h3>
+                    <p>Desenvolva força, coordenação e condicionamento físico com exercícios variados.</p>
+                </div>
+                <div class="modalidade-card">
+                    <i class="fas fa-fist-raised"></i>
+                    <h3>RIT BOX</h3>
+                    <p> A modalidade que une música, treino e diversão</p>
+                </div>
+                <div class="modalidade-card">
+                    <i class="fas fa-music"></i>
+                    <h3>RITMOS</h3>
+                    <p>Dance e queime calorias com aulas coreografadas e muita energia.</p>
+                </div>
+                <div class="modalidade-card">
+                    <i class="fas fa-heart"></i>
+                    <h3>DANÇA DO VENTRE</h3>
+                    <p>Trabalhe flexibilidade, coordenação e autoestima com essa arte milenar.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Preços -->
+    <section class="section precos" id="precos">
+        <div class="container">
+            <h2 class="section-title">VALORES MEGA GYM</h2>
+            <div class="precos-grid">
+                <div class="preco-card">
+                    <h3>DIÁRIA</h3>
+                    <div class="preco-valor">R$ 19,90</div>
+                    <div class="preco-detalhes">Acesso por um dia completo</div>
+                    <a href="#contato" class="cta-button">Escolher Plano</a>
+                </div>
+                <div class="preco-card">
+                    <h3>PLANO MENSAL</h3>
+                    <div class="preco-valor">R$ 89,90</div>
+                    <div class="preco-detalhes">Acesso ilimitado por 30 dias</div>
+                    <a href="#contato" class="cta-button">Escolher Plano</a>
+                </div>
+                <div class="preco-card destaque">
+                    <h3>PLANO SEMESTRAL</h3>
+                    <div class="preco-valor">R$ 79,90</div>
+                    <div class="preco-detalhes">6 meses com desconto especial</div>
+                    <a href="#contato" class="cta-button">Escolher Plano</a>
+                </div>
+                <div class="preco-card">
+                    <h3>PLANO ANUAL</h3>
+                    <div class="preco-valor">R$ 69,90</div>
+                    <div class="preco-detalhes">12 meses com maior economia</div>
+                    <a href="#contato" class="cta-button">Escolher Plano</a>
+                </div>
+            </div>
+            <p style="text-align: center; margin-top: 2rem; color: #cccccc;">
+                *Para parcelamentos apenas para os planos semestral e anual.<br>
+                
+            </p>
+        </div>
+    </section>
+
+    <!-- Horários -->
+    <section class="section horarios" id="horarios">
+        <div class="container">
+            <h2 class="section-title">MODALIDADES</h2>
+            <p style="text-align: center; margin-bottom: 2rem; color: #cccccc;">
+                Confira o horário das nossas aulas coletivas
+            </p>
+            <div class="horarios-container">
+                <div class="horario-item">
+                    <div>
+                        <div class="horario-modalidade">FUNCIONAL</div>
+                        <div class="horario-dias">TERÇA E QUINTA</div>
+                    </div>
+                    <div class="horario-tempo">15:00h</div>
+                </div>
+                <div class="horario-item">
+                    <div>
+                        <div class="horario-modalidade">RIT BOX</div>
+                        <div class="horario-dias">TERÇA</div>
+                    </div>
+                    <div class="horario-tempo">19:30h</div>
+                </div>
+                <div class="horario-item">
+                    <div>
+                        <div class="horario-modalidade">RIT BOX</div>
+                        <div class="horario-dias">SEXTA</div>
+                    </div>
+                    <div class="horario-tempo">19:00h</div>
+                </div>
+                <div class="horario-item">
+                    <div>
+                        <div class="horario-modalidade">RITMOS</div>
+                        <div class="horario-dias">SEGUNDA E QUINTA</div>
+                    </div>
+                    <div class="horario-tempo">19:00h</div>
+                </div>
+                <div class="horario-item">
+                    <div>
+                        <div class="horario-modalidade">DANÇA DO VENTRE</div>
+                        <div class="horario-dias">QUARTA-FEIRA</div>
+                    </div>
+                    <div class="horario-tempo">19:00h</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Parcerias -->
+    <section class="section parcerias">
+        <div class="container">
+            <h2 class="section-title">ACEITAMOS</h2>
+            <div class="parcerias-logos">
+                <div class="parceria-logo">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/c58956e2-9804-41a8-a288-d72860f8e0f9.png" alt="Logo do TotalPass - plataforma de acesso a academias e estúdios fitness" style="max-width: 120px; height: auto;" />
+                </div>
+                
+                <div class="parceria-logo">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/c8e712db-6708-4fd6-be49-b3126bb44e8c.png" alt="Logo da Wellhub - benefício corporativo para exercícios e bem-estar" style="max-width: 120px; height: auto;" />
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contato">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>CONTATO</h3>
+                    <p><i class="fas fa-phone"></i> (11) 9999-9999</p>
+                    <p><i class="fas fa-envelope"></i> contato@megagym.com.br</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Rua da Academia, 123 - São Paulo/SP</p>
+                </div>
+                <div class="footer-section">
+                    <h3>HORÁRIO DE FUNCIONAMENTO</h3>
+                    <p>Segunda a Sexta: 05:00 às 22:00</p>
+                    <p>Sábado: 08:00 às 12:00</p>
+                    
+                </div>
+                <div class="footer-section">
+                    <h3>REDES SOCIAIS</h3>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 MEGA GYM Training. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+   <script src="main.js"></script>
+</body>
+</html>
+
